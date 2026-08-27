@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Saqlain
 
-<!--
-**Mohammed-Saqlain-Ghazi/Mohammed-Saqlain-Ghazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work as an AI benchmark reviewer and full stack developer. I mainly work with Python, Django, APIs, databases, Docker, and Linux.
 
-Here are some ideas to get you started:
+Along with development work, I review technical benchmark tasks, check requirements and tests, look for edge cases, and provide feedback when something needs revision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently interested in AI evaluation, technical QA, benchmark development, and software engineering.
+
+## Tools I work with
+
+- Python and Django
+- JavaScript, HTML and CSS
+- PostgreSQL, MySQL and SQLite
+- Docker and Docker Compose
+- Ubuntu/Linux and Bash
+- Git and GitHub
+- REST APIs
